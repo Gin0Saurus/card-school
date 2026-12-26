@@ -1,0 +1,21 @@
+{
+ "name": "Card counting school",
+ "short_name": "Card school",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "background_color": "#17559f",
+ "theme_color": "#17559f",
+ "icons": [
+  {
+   "src": "icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  }
+ ]
+}
